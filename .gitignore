@@ -89,8 +89,6 @@ dmypy.json
 .pyre/
 .pytype/
 
-# LangGraph 实现代码（示例代码，不需要版本控制）
-docs/01-langgraph-claude-code.py
 
 # 其他
 *.bak
